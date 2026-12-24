@@ -1255,8 +1255,8 @@ def process_simple_doc(container_entries: list, sku_map: dict, template_bytes: b
 # =====================================================================
 # UI STREAMLIT
 # =====================================================================
-st.set_page_config(page_title="Simple Doc Automation (Python)", page_icon="📦", layout="wide")
-st.title("📦 Simple Doc Automation Generator (Python)")
+st.set_page_config(page_title="Simple Doc Automation", page_icon="📦", layout="wide")
+st.title("📦 Simple Doc Automation Generator")
 
 with st.sidebar:
     st.header("⚙️ Masterdata Ensiklopedia SKU")
